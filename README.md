@@ -110,3 +110,7 @@ Tests : `node --test tests/audio-lipsync.test.mjs`. Un test avec un véritable e
 Le chant anime une couche dédiée aux visèmes tandis que les expressions `smile`, `blink` et `surprise` restent contrôlables indépendamment. Sur une cible morphologique partagée (ex. jawOpen), la couche de bouche est prioritaire. Les morph targets personnalisés non reconnus ne sont pas écrasés. Quand l'audio s'arrête, la bouche retourne au repos tout en conservant l'expression. Les visèmes doivent **déjà exister** dans les GLB ; cela ne crée ni visage riggé ni reconnaissance phonétique automatique.
 
 Tests : `node --test tests/facial-layers.test.mjs`.
+
+## Version et politique de sécurité
+
+Version 0.1.0 (`package.json`). Le site est servi avec la politique de `_headers` : scripts de ce site uniquement. three.js 0.170.0 (licence MIT) est servi depuis `vendor/` au lieu d'un CDN ; la table d'import de `studio.html` est autorisée par son empreinte, que `npm test` recalcule.
