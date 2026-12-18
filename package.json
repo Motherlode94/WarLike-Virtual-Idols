@@ -1,0 +1,9 @@
+{
+  "name": "warlike-virtual-idols",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Site vitrine et studio de WarLike Virtual Idols",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

@@ -1,0 +1,7 @@
+# Virtual Idols : le code vient de ce site, three.js compris (vendor/). Modèles, images et sons importés par l'utilisateur : blob:, data:.
+# L'empreinte autorise la table d'import écrite dans studio.html ; tests/policy.test.mjs la recalcule.
+# 'unsafe-inline' ne concerne que les styles.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-6Y/zL1j00bF4N8qzWdOABPn8411IMX8brDizqYUPg3c='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
